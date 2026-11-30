@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <div class="tarjeta">
+        <h1>Inicio de sesión</h1>
+
+        <form method="POST">
+            <div class="grupo-campo">
+                <label for="nombre">Ingresa tu nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="grupo-campo">
+                <label for="contrasena">Ingresa tu contraseña</label>
+                <input type="password" id="contrasena" name="contrasena" required>
+            </div>
+
+            <div class="acciones">
+                <button type="submit" class="btn-submit">Verificar</button>
+            </div>
+        </form>
+
+        {% if mensaje %}
+        <div class="resultado">
+            <p>{{ mensaje }}</p>
+        </div>
+        {% endif %}
+
+        <a href="{{ url_for('index') }}" class="volver">← Volver al menú</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #efefef;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Menú principal */
+.menu-contenedor {
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.btn-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 220px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 500;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.btn-menu:hover {
+    transform: translateY(-3px);
+    opacity: 0.93;
+}
+
+.btn-ej1 {
+    background-color: #b000b5; /* Morado / magenta */
+}
+
+.btn-ej2 {
+    background-color: #8cc61a; /* Verde lima */
+}
+
+/* Tarjetas de formularios */
+.tarjeta {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 680px;
+    padding: 35px 45px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 4px;
+}
+
+.tarjeta h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 28px;
+    font-size: 36px;
+    color: #222222;
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.grupo-campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 17px;
+    color: #444444;
+}
+
+.grupo-campo input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+}
+
+.acciones {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.btn-submit {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background-color: #0b5ed7;
+}
+
+.resultado {
+    margin-top: 24px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #222222;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555555;
+    text-decoration: none;
+}
+
+.volver:hover {
+    text-decoration: underline;
+}
